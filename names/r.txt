@@ -1,0 +1,9 @@
+SLI1|8
+ragejaw|Ragejaw|42|AB29|15|sticker1|313|507
+ragejaw|Ragejaw|43|AB29|16|sticker2|919|282
+ragejaw|Ragejaw|44|AB29|17|sticker3|924|777
+ragejaw|Ragejaw|45|AB29|18|sticker4|483|369
+ragejaw|Ragejaw|46|AB29|19|sticker5|275|906
+ragejaw|Ragejaw|47|AB29|20|sticker6|301|111
+ragejaw|Ragejaw|48|AB29|21|sticker7|626|239
+ragejaw|Ragejaw|49|AB29|22|sticker8|912|67

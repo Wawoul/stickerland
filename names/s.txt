@@ -1,0 +1,14 @@
+SLI1|13
+samson_the_yote|Samson_the_Yote|66|AC29|14|sticker1|729|563
+samson_the_yote|Samson_the_Yote|67|AC29|15|sticker2|644|919
+samson_the_yote|Samson_the_Yote|68|AC29|16|sticker3|650|220
+samson_the_yote|Samson_the_Yote|69|AC29|17|sticker4|895|938
+samson_the_yote|Samson_the_Yote|70|AC29|18|sticker5|269|453
+samson_the_yote|Samson_the_Yote|71|AC29|19|Werewolf2|325|704
+samson_the_yote|Samson_the_Yote|72|AC29|20|yoteStickersnEAK|918|252
+samson_the_yote|Samson_the_Yote|73|AC29|21|yoteStickersplotting|76|774
+samson_the_yote|Samson_the_Yote|74|AC29|22|yoteStickertired|457|298
+samson_the_yote|Samson_the_Yote|75|AC29|23|yoteStickertrashcan|92|484
+snepchills|snepchills|65|AC29|13|sticker1|312|249
+swibby|swibby|30|AB29|3|Swibbler yo|129|112
+swibby|swibby|50|AB29|23|images|169|258
