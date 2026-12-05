@@ -1,0 +1,13 @@
+SLI1|12
+chenpai|Chenpai|29|AB29|2|IMG_1222|779|131
+chenpai|Chenpai|28|AB29|1|sticker1|820|928
+chocod0g|Chocod0g|40|AB29|13|sticker10|320|757
+chocod0g|Chocod0g|39|AB29|12|sticker9|113|839
+chocod0g|Chocod0g|38|AB29|11|sticker8|89|384
+chocod0g|Chocod0g|37|AB29|10|sticker7|762|673
+chocod0g|Chocod0g|36|AB29|9|sticker6|662|410
+chocod0g|Chocod0g|35|AB29|8|sticker5|510|127
+chocod0g|Chocod0g|34|AB29|7|sticker4|316|293
+chocod0g|Chocod0g|33|AB29|6|sticker3|426|921
+chocod0g|Chocod0g|32|AB29|5|sticker2|901|463
+chocod0g|Chocod0g|31|AB29|4|sticker1|524|640

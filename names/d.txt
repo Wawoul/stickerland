@@ -1,0 +1,5 @@
+SLI1|4
+daffoxy|Daffoxy|118|AC27|18|sticker4|533|353
+daffoxy|Daffoxy|117|AC27|17|sticker3|224|738
+daffoxy|Daffoxy|116|AC27|16|sticker2|703|726
+daffoxy|Daffoxy|115|AC27|15|sticker1|569|91

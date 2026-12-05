@@ -1,0 +1,18 @@
+SL1
+epoch=32
+count=135
+sheets=6
+grid=52
+per=24
+shard=150
+ovtile=78
+ovsize=2048
+ovq=26
+updated=2026-12-05 19:05 UTC
+new=PredTheWolf|AC26;Nabarcin|AC26;Nabarcin|AC26;TrideenW|AC26;TrideenW|AC26;TrideenW|AC26;TrideenW|AC26;TrideenW|AC26;TrideenW|AC26;TrideenW|AC26;TrideenW|AC26;Nabarcin|AC26
+c=AA29,AB29,AC29,AC28,AC27,AC26
+v=8,16,21,26,30,30
+ov=0,30,0,30
+nv=1,1,32,32,32,1,1,1,32,1,17,1,32,32,1,32,1,32,32,32,1,1,32,1,1,1,1
+iv=30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30
+tv=31,31,31,31,31,31

@@ -1,0 +1,10 @@
+SLI1|9
+nabarcin|Nabarcin|137|AC26|13|sticker9|926|560
+nabarcin|Nabarcin|136|AC26|12|sticker8|531|377
+nabarcin|Nabarcin|127|AC26|3|sticker7|133|838
+nabarcin|Nabarcin|126|AC26|2|sticker6|646|95
+nabarcin|Nabarcin|125|AC26|1|sticker5|740|570
+nabarcin|Nabarcin|124|AC26|0|sticker4|171|195
+nabarcin|Nabarcin|123|AC27|23|sticker3|741|66
+nabarcin|Nabarcin|122|AC27|22|sticker2|790|927
+nabarcin|Nabarcin|120|AC27|20|sticker1|237|73
