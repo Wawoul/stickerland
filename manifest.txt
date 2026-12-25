@@ -1,0 +1,18 @@
+SL1
+epoch=48
+count=178
+sheets=8
+grid=52
+per=24
+shard=150
+ovtile=78
+ovsize=2048
+ovq=26
+updated=2026-12-25 12:30 UTC
+new=TehSavage15|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC24;Voldrak|AC25;Nehwo|AC25
+c=AA29,AB29,AC29,AC28,AC27,AC26,AC25,AC24
+v=8,16,21,26,30,36,47,48
+ov=0,48,0,30
+nv=1,1,39,44,32,1,39,37,32,1,17,1,35,46,1,33,38,32,32,48,1,47,32,1,1,1,1
+iv=47,47,47,47,47,47,48,45,45,45,45,46,47,47,47,47
+tv=31,31,31,31,31,36,47,48

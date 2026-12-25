@@ -1,0 +1,12 @@
+SLI1|11
+tac_otter|tac_otter|12|AA29|11|holad|896|639
+chenpai|Chenpai|28|AB29|1|sticker1|820|928
+ragejaw|Ragejaw|44|AB29|17|sticker3|924|777
+mamadakota|MamaDakota|60|AC29|8|sticker9|483|139
+ewai|Ewai|76|AC28|0|sticker11|684|667
+mamadakota|MamaDakota|92|AC28|16|sticker18|661|854
+ewai|Ewai|108|AC27|8|sticker23|878|462
+nabarcin|Nabarcin|124|AC26|0|sticker4|171|195
+predthewolf|PredTheWolf|140|AC26|16|3 (2)|268|656
+developer x|Developer X|156|AC25|7|God|92|514
+voldrak|Voldrak|172|AC25|23|sticker11|632|760

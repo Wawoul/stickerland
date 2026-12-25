@@ -1,0 +1,14 @@
+SLI1|13
+nabarcin|Nabarcin|137|AC26|13|sticker9|926|560
+nabarcin|Nabarcin|136|AC26|12|sticker8|531|377
+nabarcin|Nabarcin|127|AC26|3|sticker7|133|838
+nabarcin|Nabarcin|126|AC26|2|sticker6|646|95
+nabarcin|Nabarcin|125|AC26|1|sticker5|740|570
+nabarcin|Nabarcin|124|AC26|0|sticker4|171|195
+nabarcin|Nabarcin|123|AC27|23|sticker3|741|66
+nabarcin|Nabarcin|122|AC27|22|sticker2|790|927
+nabarcin|Nabarcin|120|AC27|20|sticker1|237|73
+nehwo|Nehwo|171|AC25|22|samysnoodle|420|404
+ntm3193|NTM3193|155|AC25|6|Fall|498|83
+ntm3193|NTM3193|154|AC25|5|Quivern 2x2|556|890
+ntm3193|NTM3193|150|AC25|1|Avali Peek Nuno|853|150

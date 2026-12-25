@@ -1,0 +1,4 @@
+SLI1|3
+wawa|Wawa|84|AC28|8|sticker4|150|868
+wawa|Wawa|2|AA29|1|sticker2|164|382
+wawa|Wawa|1|AA29|0|coolstripedhyena|736|770

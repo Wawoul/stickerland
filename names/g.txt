@@ -1,0 +1,2 @@
+SLI1|1
+graedius|Graedius|152|AC25|3|sticker1|818|728
